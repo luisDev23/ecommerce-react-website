@@ -19,12 +19,12 @@ const products = [
   },
   {
     id: 3,
-    name: "Laptop Stand",
+    name: "Wireless Mouse",
     price: 49.99,
     image:
       "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&h=500&fit=crop",
     description:
-      "Ergonomic aluminum laptop stand that improves posture and workspace organization. Adjustable height and angle.",
+      "Ergonomic wireless mouse with precision tracking and long battery life. Comfortable for extended use.",
   },
   {
     id: 4,
@@ -37,12 +37,12 @@ const products = [
   },
   {
     id: 5,
-    name: "USB-C Hub",
+    name: "Monitor",
     price: 39.99,
     image:
       "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=500&h=500&fit=crop",
     description:
-      "Multi-port USB-C hub with HDMI, USB 3.0, and SD card reader. Expand your laptop connectivity.",
+      "HD Monitor",
   },
   {
     id: 6,
@@ -55,12 +55,12 @@ const products = [
   },
   {
     id: 7,
-    name: "Monitor Stand",
+    name: "Smart Phone",
     price: 79.99,
     image:
       "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=500&h=500&fit=crop",
     description:
-      "Dual monitor stand with adjustable height and tilt. Frees up desk space and improves ergonomics.",
+      "Smart Phone",
   },
   {
     id: 8,
@@ -77,3 +77,6 @@ export function getProducts() {
   return products;
 }
 
+export function getProductById(id) {
+  return products.find((p) => p.id === Number(id));
+}
